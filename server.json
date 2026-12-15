@@ -1,0 +1,32 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.sepehr071/iranestekhdam-mcp",
+  "title": "Iran Estekhdam jobs",
+  "description": "Read-only Iran Estekhdam job search, role and city filters, vacancy details and employer profiles.",
+  "repository": {
+    "url": "https://github.com/sepehr071/iranestekhdam-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://github.com/sepehr071/iranestekhdam-mcp",
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "iranestekhdam-mcp",
+      "version": "0.1.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "IRANESTEKHDAM_MCP_PROXY",
+          "description": "Optional HTTP proxy URL or comma-separated list for Iran Estekhdam. Requests go directly to the site by default. System proxy settings are ignored.",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}
